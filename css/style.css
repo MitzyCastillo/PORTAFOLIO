@@ -1014,6 +1014,10 @@ span {
         justify-content: center;
         text-align: center;
     }
+
+    .infoText{
+        width: max-content;
+    }
 }
 
 
@@ -1105,5 +1109,8 @@ span {
         display: flex;
         justify-content: center;
         text-align: center;
+    }
+       .infoText{
+        width: max-content;
     }
 }
