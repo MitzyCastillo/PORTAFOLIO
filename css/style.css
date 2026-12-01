@@ -1,17 +1,21 @@
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:wght@700&family=Poppins:wght@400;500;600;700&display=swap');
+
 @font-face {
     font-family: 'Kalufira';
-    src: url('/tipografia/Kalufira.otf');
+    src: url('/tipografia/Kalufira.otf') format('opentype');
+    font-display: swap;
 }
 
 @font-face {
     font-family: 'JosefinSans';
-    src: url('/tipografia/Josefin_Sans-Regular.ttf');
+    src: url('/tipografia/Josefin_Sans-Regular.ttf') format('truetype');
+    font-display: swap;
 }
 
-@font-face{
+@font-face {
     font-family: 'Pilowlava';
-    src: url('/tipografia/Pilowlava-Regular.otf');
+    src: url('/tipografia/Pilowlava-Regular.otf') format('opentype');
+    font-display: swap;
 }
 
 html {
