@@ -8,6 +8,14 @@
     font-family: 'JosefinSans';
     src: url('/tipografia/Josefin_Sans-Regular.ttf');
 }
+
+@font-face{
+    font-family: 'Pilowlava';
+    src: url('/tipografia/Pilowlava-Regular.ttf');
+}
+
+
+
 html {
     scroll-behavior: smooth;
     overflow-x: hidden;
