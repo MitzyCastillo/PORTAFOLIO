@@ -1094,4 +1094,10 @@ span {
     .slogan {
         font-size: 15px;
     }
+        .tituloDalessa{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
 }
