@@ -593,7 +593,7 @@ span {
 }
 
 .tituloLama {
-    font-family: Pilowlava, sans-serif;
+    font-family: var(--font3);
     font-size: var(--fs-h2);
     color: #C65A1E;
     text-align: center;
