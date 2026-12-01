@@ -766,6 +766,7 @@ span {
     .openNav {
         display: block;
         color:var(--secondary-color);
+        margin-left: auto;
     }
 
     .navNavegacion {
